@@ -11,6 +11,10 @@ import mappings as cfg
 from scipy.stats import chi2_contingency
 import seaborn as sns
 import matplotlib.pyplot as plt
+from sklearn.model_selection import train_test_split
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import classification_report
+
 
 # Force pandas to display every single column without truncation
 pd.set_option('display.max_columns', None)
@@ -136,8 +140,34 @@ def calc_pvalues(df_path, target_col='Target', output_csv='significance.csv'):
     print(f"Saved significance results to '{output_csv}'.")
     return significance_df
 
-
-calc_pvalues('mapped_student_data.csv')
-
+#calc_pvalues('mapped_student_data.csv')
 
 
+def add_dropout_risk(df_path, output_csv='dropout_risk.csv'):
+    df = pd.read_csv(df_path)
+    risk_tiers = {
+        'Very Low Risk': (0.0, 0.2),
+        'Low Risk': (0.2, 0.4),
+        'Medium Risk': (0.4, 0.6),
+        'High Risk': (0.6, 0.8),
+        'Very High Risk': (0.8, 1.0)
+    }
+
+    known_mask = df['Target'].isin(['Dropout', 'Graduate'])
+    known_df = df[known_mask]
+    y = (known_df['Target'] == 'Dropout').astype(int)
+
+    x_all = pd.get_dummies(df.drop(columns=['Target', 'Curricular units 2nd sem (credited)', 'Curricular units 2nd sem (enrolled)', 'Curricular units 2nd sem (evaluations)', 'Curricular units 2nd sem (approved)', 'Curricular units 2nd sem (grade)', 'Curricular units 2nd sem (without evaluations)']), drop_first=True)
+    x_known = x_all[known_mask]
+
+    x_train, x_test, y_train, y_test = train_test_split(x_known, y, test_size=0.2, random_state=42)
+    model = RandomForestClassifier( random_state=42)
+    model.fit(x_train, y_train)
+    #print(classification_report(y_test, model.predict(x_test)))
+    df['Dropout Risk Score'] = model.predict_proba(x_all)[:, 1]
+    df['Risk Tier'] = pd.cut(df['Dropout Risk Score'], bins=[0, 0.2, 0.4, 0.6, 0.8, 1], labels=list(risk_tiers.keys()), include_lowest=True)
+    df.to_csv(output_csv, index=False)
+
+add_dropout_risk('mapped_student_data.csv')
+
+    

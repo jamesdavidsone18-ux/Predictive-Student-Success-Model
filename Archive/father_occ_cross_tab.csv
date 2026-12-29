@@ -1,0 +1,47 @@
+Father's occupation,Dropout,Enrolled,Graduate
+(blank),0.6842105263157895,0.10526315789473684,0.21052631578947367
+Administrative staff,0.3601036269430052,0.19170984455958548,0.4481865284974093
+Armed Forces Officers,0.0,0.0,1.0
+Armed Forces Professions,0.31954887218045114,0.20300751879699247,0.4774436090225564
+Armed Forces Sergeants,0.0,0.5,0.5
+"Data, accounting, statistical, financial services and registry-related operators",0.0,0.0,1.0
+Directors of administrative and commercial services,0.5,0.5,0.0
+"Farmers and Skilled Workers in Agriculture, Fisheries and Forestry",0.28512396694214875,0.19834710743801653,0.5165289256198347
+"Farmers, livestock keepers, fishermen, hunters and gatherers, subsistence",0.0,0.6,0.4
+Fixed plant and machine operators,0.0,0.3333333333333333,0.6666666666666666
+Health professionals,0.0,0.5,0.5
+"Hotel, catering, trade and other services directors",0.0,0.0,1.0
+Information and communication technology technicians,0.0,0.3333333333333333,0.6666666666666666
+Installation and Machine Operators and Assembly Workers,0.29559748427672955,0.17295597484276728,0.5314465408805031
+Intermediate Level Technicians and Professions,0.296875,0.1640625,0.5390625
+Intermediate level science and engineering technicians and professions,0.0,0.0,1.0
+"Intermediate level technicians from legal, social, sports, cultural and similar services",0.0,1.0,0.0
+Market-oriented farmers and skilled agricultural and animal production workers,0.0,1.0,0.0
+Meal preparation assistants,0.5,0.0,0.5
+"Office workers, secretaries in general and data processing operators",0.0,0.0,1.0
+Other Armed Forces personnel,0.25,0.25,0.5
+Other Situation,0.7076923076923077,0.0,0.2923076923076923
+Other administrative support staff,0.0,0.375,0.625
+"Personal Services, Security and Safety Workers and Sellers",0.2868217054263566,0.20736434108527133,0.5058139534883721
+Personal care workers and the like,0.0,0.0,1.0
+Protection and security services personnel,0.0,0.0,1.0
+"Representatives of the Legislative Power and Executive Bodies, Directors, Directors and Executive Managers",0.3582089552238806,0.17164179104477612,0.4701492537313433
+"Skilled Workers in Industry, Construction and Craftsmen",0.27627627627627627,0.16666666666666666,0.5570570570570571
+"Skilled construction workers and the like, except electricians",0.0,0.625,0.375
+Skilled workers in electricity and electronics,0.0,0.0,1.0
+"Skilled workers in metallurgy, metalworking and similar",0.0,0.5,0.5
+Specialists in Intellectual and Scientific Activities,0.3553299492385787,0.25380710659898476,0.39086294416243655
+"Specialists in finance, accounting, administrative organization, public and commercial relations",0.0,0.0,1.0
+"Specialists in the physical sciences, mathematics, engineering and related techniques",0.0,1.0,0.0
+Street vendors (except food) and street service providers,0.0,0.0,1.0
+Student,0.640625,0.0234375,0.3359375
+"Technicians and professionals, of intermediate level of health",0.0,1.0,0.0
+Unskilled Workers,0.3198019801980198,0.1613861386138614,0.5188118811881188
+"Unskilled workers in agriculture, animal production, fisheries and forestry",0.0,0.3333333333333333,0.6666666666666666
+"Unskilled workers in extractive industry, construction, manufacturing and transport ",0.13333333333333333,0.5333333333333333,0.3333333333333333
+Vehicle drivers and mobile equipment operators,0.0,0.6666666666666666,0.3333333333333333
+"Workers in food processing, woodworking, clothing and other industries and crafts",0.0,0.5,0.5
+assembly workers,0.0,0.5,0.5
+personal service workers,0.0,0.0,1.0
+sellers,0.3333333333333333,0.6666666666666666,0.0
+teachers,0.0,0.6666666666666666,0.3333333333333333
